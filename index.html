@@ -487,10 +487,6 @@ works.forEach((work) => {
   /* 화면에는 label만 표시 */
   item.textContent = work.label;
 
-  /* Four Sounds는 항상 빨간색 */
-  if (work.id === "Four Sounds") {
-    item.style.color = "red";
-  }
 
   /* 연도 구분선은 클릭할 수 없음 */
   if (work.id === null) {
@@ -504,10 +500,7 @@ works.forEach((work) => {
 
       /* 이전 메뉴의 색상 복원 */
       if (selectedWork) {
-        selectedWork.style.color =
-          selectedWork.dataset.workId === "Four Sounds"
-            ? "red"
-            : "black";
+        selectedWork.style.color = "black";
       }
 
       /* 현재 선택한 메뉴 저장 */
